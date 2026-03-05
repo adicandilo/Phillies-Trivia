@@ -1,0 +1,10 @@
+/* Reset browser defaults that conflict with our design */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
